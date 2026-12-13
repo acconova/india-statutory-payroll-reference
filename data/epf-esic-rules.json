@@ -1,0 +1,16 @@
+{
+  "epf": {
+    "employee_rate_percent": 12.0,
+    "employer_epf_rate_percent": 3.67,
+    "employer_eps_rate_percent": 8.33,
+    "statutory_wage_ceiling_inr": 15000,
+    "reference_interest_rate_percent": 8.25,
+    "source_note": "Verify current notifications on https://www.epfindia.gov.in/ and test numbers via https://acconova.in/epf-calculator/"
+  },
+  "esic": {
+    "employee_rate_percent": 0.75,
+    "employer_rate_percent": 3.25,
+    "monthly_gross_ceiling_inr": 21000,
+    "source_note": "Verify applicability on https://www.esic.gov.in/"
+  }
+}

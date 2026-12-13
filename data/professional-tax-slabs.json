@@ -1,0 +1,28 @@
+{
+  "annual_constitutional_cap_inr": 2500,
+  "states_verified_examples": [
+    {
+      "state": "Maharashtra",
+      "schedule": "Schedule I (Salary Entry)",
+      "rules": [
+        "General salary: up to Rs 7,500 nil; above Rs 7,500 to Rs 10,000 = Rs 175/month; above Rs 10,000 = Rs 200/month (February = Rs 300).",
+        "Women: salary up to Rs 25,000/month exempt; above Rs 25,000 follows Rs 200/month (February = Rs 300)."
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "schedule": "PT Act 2025 amendment (effective 1 April 2025)",
+      "rules": [
+        "Monthly gross below Rs 25,000: nil; Rs 25,000 and above: Rs 200/month (February = Rs 300)."
+      ]
+    },
+    {
+      "state": "Telangana",
+      "schedule": "Monthly salary schedule",
+      "rules": [
+        "Up to Rs 15,000 nil; above Rs 15,000 to Rs 20,000 = Rs 150/month; above Rs 20,000 = Rs 200/month."
+      ]
+    }
+  ],
+  "calculator_url": "https://acconova.in/pt-calculator/"
+}
