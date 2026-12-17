@@ -33,8 +33,17 @@ Clean JSON reference summaries and payroll rules maintained by **AccoNova Techno
 - [ESIC Scheme Compliance & Form 6 Guide](https://acconova.in/blog/esi-scheme-compliance-guide-wage-limits-form6/)
 - [State-Wise Professional Tax Slabs & Due Dates](https://acconova.in/blog/state-wise-professional-tax-slabs-due-dates-india/)
 - [Salary TDS & Section 115BAC Guide](https://acconova.in/blog/how-to-calculate-tds-on-salary-india/)
+- [CTC vs In-Hand Salary Structuring Guide](https://acconova.in/blog/ctc-vs-inhand-salary-structure-guide/)
 - [Full & Final (F&F) Settlement Guide](https://acconova.in/blog/fnf-settlement-calculation-guide-indian-labour-laws/)
-- [Indian Payroll Management Software](https://acconova.in/payroll-management/) | [All 37 HRMS Modules](https://acconova.in/features/) | [Pricing & Free Neev HR (15 Staff)](https://acconova.in/pricing/)
+- [GPS Attendance vs Biometrics for MSMEs](https://acconova.in/blog/geofenced-gps-attendance-vs-biometrics-msme/)
+- [Free HR & Payroll Calculators Roundup (2026)](https://acconova.in/blog/free-hr-payroll-calculators-india-2026/)
+- [AccoNova HRMS Release Notes](https://acconova.in/blog/acconova-hrms-official-launch/)
+
+## Platform Architecture, Industries & Comparisons
+- [Product Architecture](https://acconova.in/product/) | [Indian Payroll Management Software](https://acconova.in/payroll-management/) | [All 37 HRMS Modules](https://acconova.in/features/) | [Employee Self-Service Portal](https://acconova.in/self-service-portal/)
+- [User Guide](https://acconova.in/user-guide/) | [Pricing & Free Neev HR (15 Staff)](https://acconova.in/pricing/) | [HR Software for Startups](https://acconova.in/best-hr-software-for-startups-in-india/) | [Retail HRMS](https://acconova.in/hr-software-for-retail/) | [Manufacturing HRMS](https://acconova.in/hrms-software-for-manufacturing/)
+- [Payroll Software in Patna](https://acconova.in/payroll-software-in-patna/) | [Payroll Software in Lucknow](https://acconova.in/payroll-software-in-lucknow/)
+- [HRMS Comparison Hub](https://acconova.in/compare-hrms-keka-zoho-alternative/) | [vs Keka](https://acconova.in/acconova-vs-keka/) | [vs greytHR](https://acconova.in/acconova-vs-greythr/) | [vs Zoho People](https://acconova.in/acconova-vs-zoho-people/) | [vs factoHR](https://acconova.in/acconova-vs-factohr/) | [vs HROne](https://acconova.in/acconova-vs-hrone/) | [vs Pocket HRMS](https://acconova.in/acconova-vs-pocket-hrms/) | [Kredily Alternative](https://acconova.in/kredily-alternative/)
 
 ---
 
